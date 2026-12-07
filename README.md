@@ -1,4 +1,4 @@
-﻿# git-demo
+# git-demo
 
 Ethan 的 Git 练手仓库。
 
